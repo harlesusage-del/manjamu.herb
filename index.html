@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jamu Tradisional Modern – Ramuan herbal pilihan, dibuat dengan bahan alami berkualitas tinggi. Pesan langsung via WhatsApp." />
+  <meta name="keywords" content="jamu, herbal, tradisional, kunyit asam, beras kencur, temulawak, minuman kesehatan" />
+  <meta name="author" content="Jamu Nusantara" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jamu Nusantara – Tradisi Sehat Modern" />
+  <meta property="og:description" content="Ramuan herbal pilihan dari bahan alami. Sehat seperti nenek moyang." />
+  <meta property="og:type" content="website" />
+  <title>Jamu Nusantara – Tradisi Sehat Modern</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════════════ -->
+  <div id="loading-screen" role="status" aria-label="Memuat halaman">
+    <div class="loading-content">
+      <div class="loading-logo">
+        <img src="assets/images/logo.png" alt="Logo Jamu Nusantara" id="loading-logo-img" onerror="this.style.display='none'; document.getElementById('loading-logo-text').style.display='block';" />
+        <span id="loading-logo-text" class="loading-logo-fallback" style="display:none;">✦</span>
+      </div>
+      <h1 class="loading-title">Jamu Nusantara</h1>
+      <p class="loading-subtitle">Selamat datang di Jamu Tradisional Modern</p>
+      <div class="loading-spinner" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <!-- END LOADING SCREEN -->
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <header id="main-header" role="banner">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a href="#home" class="nav-brand" aria-label="Jamu Nusantara - Halaman Utama">
+        <img src="assets/images/logo.png" alt="Logo Jamu Nusantara" class="nav-logo" onerror="this.style.display='none';" />
+        <span class="nav-brand-text">Jamu <em>Nusantara</em></span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home">Beranda</a></li>
+        <li><a href="#shop" class="nav-link" data-section="shop">Produk</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">Tentang Kami</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Kontak</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Cart Button -->
+        <button id="cart-toggle-btn" class="nav-cart-btn" aria-label="Buka keranjang belanja" aria-expanded="false">
+          <i class="fas fa-shopping-basket" aria-hidden="true"></i>
+          <span id="cart-badge" class="cart-badge" aria-live="polite" aria-atomic="true">0</span>
+        </button>
+
+        <!-- Burger Menu Mobile -->
+        <button id="burger-btn" class="burger-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Menu mobile" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home">
+          <i class="fas fa-home" aria-hidden="true"></i> Beranda
+        </a></li>
+        <li><a href="#shop" class="mobile-nav-link" data-section="shop">
+          <i class="fas fa-store" aria-hidden="true"></i> Produk
+        </a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">
+          <i class="fas fa-leaf" aria-hidden="true"></i> Tentang Kami
+        </a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Kontak
+        </a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <p class="mobile-menu-tagline">✦ Herbal Alami, Sehat Alami ✦</p>
+      </div>
+    </div>
+  </header>
+  <!-- END NAVIGATION -->
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════════════ -->
+  <main id="main-content" role="main">
+
+    <!-- ───────────────────────────────────────────
+         HERO SECTION
+    ─────────────────────────────────────────── -->
+    <section id="home" class="hero-section" aria-label="Selamat datang">
+      <div class="hero-bg-decoration" aria-hidden="true">
+        <div class="hero-circle hero-circle-1"></div>
+        <div class="hero-circle hero-circle-2"></div>
+        <div class="hero-leaf hero-leaf-1">🌿</div>
+        <div class="hero-leaf hero-leaf-2">🍃</div>
+        <div class="hero-leaf hero-leaf-3">✦</div>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Hero Text -->
+          <div class="hero-content">
+            <span class="hero-badge">
+              <i class="fas fa-seedling" aria-hidden="true"></i> 100% Bahan Alami
+            </span>
+            <h1 class="hero-title">
+              Racikan <em>Leluhur</em>,<br />
+              <span class="hero-title-accent">Kesehatan</span> Masa Kini
+            </h1>
+            <p class="hero-desc">
+              Jamu Nusantara hadir dengan ramuan herbal tradisional pilihan, 
+              dibuat dengan penuh cinta dari bahan-bahan alami berkualitas tinggi. 
+              Rasakan khasiat nyata, seperti yang telah dipercaya turun-temurun.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#shop" class="btn btn-primary btn-lg">
+                <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                Pesan Sekarang
+              </a>
+              <a href="#about" class="btn btn-outline btn-lg">
+                Pelajari Lebih
+              </a>
+            </div>
+            <div class="hero-trust-badges" aria-label="Keunggulan kami">
+              <div class="trust-badge">
+                <i class="fas fa-leaf" aria-hidden="true"></i>
+                <span>Alami</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true">•</div>
+              <div class="trust-badge">
+                <i class="fas fa-home" aria-hidden="true"></i>
+                <span>Produksi Rumahan</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true">•</div>
+              <div class="trust-badge">
+                <i class="fas fa-heart" aria-hidden="true"></i>
+                <span>Penuh Cinta</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image -->
+          <div class="hero-image-wrapper" aria-hidden="true">
+            <div class="hero-image-frame">
+              <img
+                src="assets/images/hero-jamu.jpg"
+                alt="Koleksi jamu tradisional Nusantara"
+                class="hero-main-image"
+                onerror="this.parentElement.classList.add('hero-image-placeholder')"
+                loading="eager"
+              />
+              <div class="hero-image-overlay"></div>
+            </div>
+            <!-- Floating badges on image -->
+            <div class="hero-float-card hero-float-card-1">
+              <span class="float-icon">🌿</span>
+              <div>
+                <strong>Kunyit Asam</strong>
+                <small>Detoks & Stamina</small>
+              </div>
+            </div>
+            <div class="hero-float-card hero-float-card-2">
+              <span class="float-icon">⭐</span>
+              <div>
+                <strong>Terlaris</strong>
+                <small>Beras Kencur</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll untuk produk</span>
+        <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+      </div>
+    </section>
+    <!-- END HERO -->
+
+    <!-- ───────────────────────────────────────────
+         FEATURED STRIP (4-6 produk unggulan)
+    ─────────────────────────────────────────── -->
+    <section id="featured" class="featured-section" aria-label="Produk unggulan">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">✦ Pilihan Terbaik ✦</span>
+          <h2 class="section-title">Produk Unggulan</h2>
+          <p class="section-desc">Ramuan terpopuler yang paling banyak dicari pelanggan setia kami</p>
+        </div>
+
+        <!-- Featured Grid – diisi JS -->
+        <div id="featured-grid" class="featured-grid" role="list" aria-label="Daftar produk unggulan">
+          <!-- JS akan inject card produk featured di sini -->
+        </div>
+
+        <div class="section-cta center">
+          <a href="#shop" class="btn btn-primary">
+            <i class="fas fa-store" aria-hidden="true"></i>
+            Lihat Semua Produk
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- END FEATURED -->
+
+    <!-- ───────────────────────────────────────────
+         BANNER / TRUST STRIP
+    ─────────────────────────────────────────── -->
+    <div class="trust-strip" role="complementary" aria-label="Keunggulan Jamu Nusantara">
+      <div class="trust-strip-inner">
+        <div class="trust-item">
+          <i class="fas fa-leaf" aria-hidden="true"></i>
+          <span>Bahan 100% Alami</span>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-mortar-pestle" aria-hidden="true"></i>
+          <span>Resep Tradisional Teruji</span>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-truck" aria-hidden="true"></i>
+          <span>Pengiriman Segar</span>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-comments" aria-hidden="true"></i>
+          <span>Konsultasi Gratis via WA</span>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-shield-heart" aria-hidden="true"></i>
+          <span>Tanpa Bahan Pengawet</span>
+        </div>
+      </div>
+    </div>
+    <!-- END TRUST STRIP -->
+
+    <!-- ───────────────────────────────────────────
+         SHOP SECTION
+    ─────────────────────────────────────────── -->
+    <section id="shop" class="shop-section" aria-label="Toko produk jamu">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">✦ Toko Kami ✦</span>
+          <h2 class="section-title">Semua Produk</h2>
+          <p class="section-desc">Temukan ramuan herbal yang tepat untuk kebutuhan kesehatan Anda</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="shop-filter-bar" role="group" aria-label="Filter kategori produk">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">
+            <i class="fas fa-th" aria-hidden="true"></i> Semua
+          </button>
+          <button class="filter-btn" data-filter="detox" aria-pressed="false">
+            <i class="fas fa-leaf" aria-hidden="true"></i> Detoks
+          </button>
+          <button class="filter-btn" data-filter="stamina" aria-pressed="false">
+            <i class="fas fa-bolt" aria-hidden="true"></i> Stamina
+          </button>
+          <button class="filter-btn" data-filter="beauty" aria-pressed="false">
+            <i class="fas fa-spa" aria-hidden="true"></i> Kecantikan
+          </button>
+          <button class="filter-btn" data-filter="digestive" aria-pressed="false">
+            <i class="fas fa-seedling" aria-hidden="true"></i> Pencernaan
+          </button>
+        </div>
+
+        <!-- Products Grid – diisi JS -->
+        <div id="products-grid" class="products-grid" role="list" aria-label="Daftar semua produk">
+          <!-- JS inject product cards here -->
+        </div>
+
+        <!-- Empty state -->
+        <div id="shop-empty" class="shop-empty" hidden aria-live="polite">
+          <i class="fas fa-search" aria-hidden="true"></i>
+          <p>Tidak ada produk dalam kategori ini.</p>
+          <button class="btn btn-outline" id="reset-filter-btn">Tampilkan Semua</button>
+        </div>
+      </div>
+    </section>
+    <!-- END SHOP -->
+
+    <!-- ───────────────────────────────────────────
+         ABOUT / STORY SECTION
+    ─────────────────────────────────────────── -->
+    <section id="about" class="about-section" aria-label="Tentang Jamu Nusantara">
+      <div class="container">
+        <div class="about-grid">
+          <!-- About Image -->
+          <div class="about-image-side" aria-hidden="true">
+            <div class="about-image-frame">
+              <img
+                src="assets/images/about-jamu.jpg"
+                alt="Proses pembuatan jamu tradisional"
+                class="about-main-image"
+                onerror="this.parentElement.classList.add('about-image-placeholder')"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-badge-decoration">
+              <div class="about-badge">
+                <span class="about-badge-icon">🌿</span>
+                <span class="about-badge-text">Herbal Asli<br/>Indonesia</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Content -->
+          <div class="about-content">
+            <span class="section-eyebrow">✦ Kisah Kami ✦</span>
+            <h2 class="section-title left">Dari Dapur Nenek,<br /><em>untuk Kesehatan Anda</em></h2>
+            <p class="about-text">
+              Jamu Nusantara lahir dari kecintaan pada warisan leluhur. Bermula dari resep nenek 
+              yang sudah dipakai turun-temurun, kami membawa cita rasa otentik jamu tradisional 
+              ke tangan generasi modern.
+            </p>
+            <p class="about-text">
+              Setiap tetes jamu kami dibuat dengan tangan penuh kasih sayang, menggunakan 
+              bahan-bahan segar pilihan yang diproses secara bersih dan higienis. 
+              Tidak ada bahan pengawet buatan, tidak ada pewarna artifisial — 
+              hanya alam dalam kemurniannya.
+            </p>
+
+            <!-- Values List -->
+            <ul class="about-values" role="list" aria-label="Nilai-nilai kami">
+              <li class="about-value-item">
+                <span class="value-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                <div>
+                  <strong>Produksi Rumahan, Bersih & Higienis</strong>
+                  <p>Dibuat di dapur bersertifikat, penuh perhatian di setiap langkah.</p>
+                </div>
+              </li>
+              <li class="about-value-item">
+                <span class="value-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                <div>
+                  <strong>Bahan Alami Tanpa Pengawet</strong>
+                  <p>Rempah-rempah segar langsung dari petani lokal terpercaya.</p>
+                </div>
+              </li>
+              <li class="about-value-item">
+                <span class="value-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                <div>
+                  <strong>Resep Otentik Teruji Waktu</strong>
+                  <p>Formula tradisional yang telah dipraktikkan selama generasi.</p>
+                </div>
+              </li>
+            </ul>
+
+            <!-- Important Disclaimer -->
+            <div class="about-disclaimer" role="note" aria-label="Disclaimer penting">
+              <i class="fas fa-info-circle" aria-hidden="true"></i>
+              <div>
+                <strong>Informasi Penting:</strong>
+                <p>
+                  Produk kami adalah minuman herbal tradisional. 
+                  <strong>Bukan obat</strong> dan tidak menggantikan pengobatan medis. 
+                  Konsultasikan dengan dokter jika Anda memiliki kondisi kesehatan tertentu.
+                  Produk ini <strong>belum terdaftar BPOM / PIRT</strong>.
+                </p>
+              </div>
+            </div>
+
+            <a href="#shop" class="btn btn-primary" style="margin-top:1.5rem;">
+              <i class="fas fa-shopping-bag" aria-hidden="true"></i> Coba Produk Kami
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END ABOUT -->
+
+    <!-- ───────────────────────────────────────────
+         TESTIMONIAL SECTION
+    ─────────────────────────────────────────── -->
+    <section class="testimonial-section" aria-label="Testimoni pelanggan">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">✦ Kata Mereka ✦</span>
+          <h2 class="section-title">Dipercaya Pelanggan Kami</h2>
+        </div>
+        <div class="testimonial-grid" role="list">
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-stars" aria-label="5 bintang">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "Kunyit asam-nya segar banget! Udah 2 bulan rutin minum, badan lebih enteng dan 
+              perut nggak gampang kembung lagi. Recommended banget!"
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">S</div>
+              <div>
+                <strong>Sari Dewi</strong>
+                <small>Pelanggan setia, Jakarta</small>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card testimonial-card-featured" role="listitem">
+            <div class="testimonial-stars" aria-label="5 bintang">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "Beras kencur-nya autentik, rasanya persis buatan emak. Anak-anak juga suka 
+              banget. Senang bisa jajan jamu yang beneran tradisional, bukan yang instan-instan."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">B</div>
+              <div>
+                <strong>Budi Santoso</strong>
+                <small>Pelanggan tetap, Bandung</small>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-stars" aria-label="5 bintang">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "Pelayanannya ramah, pengirimannya cepat, dan yang paling penting jamunya enak 
+              dan terasa khasiatnya. Konsultasi via WA juga helpful banget buat pilih produk."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">R</div>
+              <div>
+                <strong>Rina Kusuma</strong>
+                <small>Pelanggan baru, Surabaya</small>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- END TESTIMONIAL -->
+
+    <!-- ───────────────────────────────────────────
+         CONTACT SECTION
+    ─────────────────────────────────────────── -->
+    <section id="contact" class="contact-section" aria-label="Hubungi kami">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <span class="section-eyebrow">✦ Hubungi Kami ✦</span>
+            <h2 class="section-title left">Ada Pertanyaan?<br /><em>Kami Siap Membantu</em></h2>
+            <p class="contact-desc">
+              Tim kami siap membantu Anda menemukan produk yang tepat, 
+              menjawab pertanyaan tentang bahan, dan memberikan saran kesehatan herbal.
+            </p>
+
+            <div class="contact-channels" role="list" aria-label="Saluran kontak">
+              <a href="https://wa.me/6281234567890?text=Halo%20Jamu%20Nusantara%2C%20saya%20ingin%20bertanya..." 
+                 class="contact-channel wa-channel" 
+                 target="_blank" rel="noopener noreferrer" 
+                 role="listitem"
+                 aria-label="Chat WhatsApp Jamu Nusantara">
+                <div class="channel-icon">
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </div>
+                <div class="channel-info">
+                  <strong>WhatsApp</strong>
+                  <span>+62 812-3456-7890</span>
+                  <small>Respons cepat, jam 08.00–21.00 WIB</small>
+                </div>
+                <i class="fas fa-external-link-alt channel-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://instagram.com/jamunusantara" 
+                 class="contact-channel ig-channel" 
+                 target="_blank" rel="noopener noreferrer" 
+                 role="listitem"
+                 aria-label="Instagram Jamu Nusantara">
+                <div class="channel-icon">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                </div>
+                <div class="channel-info">
+                  <strong>Instagram</strong>
+                  <span>@jamunusantara</span>
+                  <small>Update produk & promo terbaru</small>
+                </div>
+                <i class="fas fa-external-link-alt channel-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="mailto:hello@jamunusantara.id" 
+                 class="contact-channel email-channel" 
+                 role="listitem"
+                 aria-label="Email Jamu Nusantara">
+                <div class="channel-icon">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                </div>
+                <div class="channel-info">
+                  <strong>Email</strong>
+                  <span>hello@jamunusantara.id</span>
+                  <small>Untuk pertanyaan formal & kerja sama</small>
+                </div>
+                <i class="fas fa-external-link-alt channel-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Consult Form -->
+          <div class="contact-form-side">
+            <div class="consult-form-card">
+              <div class="consult-form-header">
+                <i class="fas fa-comments" aria-hidden="true"></i>
+                <h3>Konsultasi Cepat</h3>
+                <p>Isi form ini, kami reply via WhatsApp</p>
+              </div>
+              <form id="quick-consult-form" novalidate aria-label="Form konsultasi cepat">
+                <div class="form-group">
+                  <label for="qc-name">Nama Anda <span class="required" aria-label="wajib diisi">*</span></label>
+                  <input type="text" id="qc-name" name="name" 
+                         placeholder="Contoh: Budi Santoso" 
+                         autocomplete="name"
+                         maxlength="100"
+                         required aria-required="true" />
+                  <span class="field-error" id="qc-name-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="qc-phone">Nomor WhatsApp <span class="required" aria-label="wajib diisi">*</span></label>
+                  <input type="tel" id="qc-phone" name="phone" 
+                         placeholder="Contoh: 081234567890" 
+                         autocomplete="tel"
+                         maxlength="15"
+                         required aria-required="true" />
+                  <span class="field-error" id="qc-phone-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="qc-question">Pertanyaan / Keluhan Kesehatan <span class="required" aria-label="wajib diisi">*</span></label>
+                  <textarea id="qc-question" name="question" 
+                            placeholder="Contoh: Saya sering perut kembung, produk apa yang cocok?"
+                            rows="4"
+                            maxlength="500"
+                            required aria-required="true"></textarea>
+                  <span class="field-error" id="qc-question-error" role="alert" aria-live="polite"></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" id="qc-submit-btn">
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  Kirim via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END CONTACT -->
+
+  </main>
+  <!-- END MAIN CONTENT -->
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer id="main-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-brand-col">
+            <div class="footer-brand">
+              <img src="assets/images/logo.png" alt="Logo Jamu Nusantara" class="footer-logo" onerror="this.style.display='none';" />
+              <span class="footer-brand-name">Jamu <em>Nusantara</em></span>
+            </div>
+            <p class="footer-tagline">
+              Ramuan herbal tradisional, dibuat dengan cinta dari bahan-bahan alami pilihan. 
+              Sehat alami, sehat sesungguhnya.
+            </p>
+            <div class="footer-social" aria-label="Media sosial kami">
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" 
+                 class="social-link" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/jamunusantara" target="_blank" rel="noopener noreferrer" 
+                 class="social-link" aria-label="Instagram">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:hello@jamunusantara.id" 
+                 class="social-link" aria-label="Email">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <div class="footer-nav-col">
+            <h4 class="footer-col-title">Navigasi</h4>
+            <ul class="footer-links" role="list">
+              <li><a href="#home" class="footer-link">Beranda</a></li>
+              <li><a href="#shop" class="footer-link">Produk Kami</a></li>
+              <li><a href="#about" class="footer-link">Tentang Kami</a></li>
+              <li><a href="#contact" class="footer-link">Kontak</a></li>
+            </ul>
+          </div>
+
+          <!-- Produk -->
+          <div class="footer-products-col">
+            <h4 class="footer-col-title">Produk Populer</h4>
+            <ul class="footer-links" role="list" id="footer-products-list">
+              <!-- Diisi oleh JS -->
+            </ul>
+          </div>
+
+          <!-- Info / Legal -->
+          <div class="footer-legal-col">
+            <h4 class="footer-col-title">Informasi</h4>
+            <ul class="footer-links" role="list">
+              <li>
+                <button class="footer-link-btn" onclick="showModal('modal-privacy')" aria-haspopup="dialog">
+                  Kebijakan Privasi
+                </button>
+              </li>
+              <li>
+                <button class="footer-link-btn" onclick="showModal('modal-terms')" aria-haspopup="dialog">
+                  Syarat & Ketentuan
+                </button>
+              </li>
+              <li>
+                <button class="footer-link-btn" onclick="showModal('modal-shipping')" aria-haspopup="dialog">
+                  Kebijakan Pengiriman
+                </button>
+              </li>
+              <li>
+                <button class="footer-link-btn" onclick="showModal('modal-refund')" aria-haspopup="dialog">
+                  Kebijakan Pengembalian
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Disclaimer strip -->
+        <div class="footer-disclaimer" role="note" aria-label="Disclaimer produk herbal">
+          <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
+          <p>
+            <strong>Disclaimer:</strong> Produk Jamu Nusantara adalah minuman herbal tradisional dan 
+            <strong>bukan obat</strong>. Tidak menggantikan pengobatan medis profesional. 
+            Konsultasikan dengan dokter sebelum mengonsumsi jika Anda memiliki kondisi kesehatan tertentu, 
+            sedang hamil, menyusui, atau mengonsumsi obat-obatan tertentu. 
+            Produk ini <strong>belum terdaftar BPOM / PIRT</strong>. 
+            Hentikan konsumsi jika terjadi reaksi yang tidak diinginkan.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copyright">
+          &copy; <span id="footer-year">2024</span> Jamu Nusantara. Semua hak dilindungi. 
+          Dibuat dengan <i class="fas fa-heart" aria-hidden="true" style="color:#e74c3c;"></i> di Indonesia.
+        </p>
+        <p class="footer-made-with">
+          🌿 Herbal Alami · Produksi Rumahan · Tanpa Pengawet
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+  <!-- ═══════════════════════════════════════════════
+       PRODUCT DETAIL POPUP / MODAL
+  ═══════════════════════════════════════════════ -->
+  <div id="product-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-product-name" hidden>
+    <div class="modal-container product-modal-container">
+      <button class="modal-close" id="product-modal-close" aria-label="Tutup detail produk">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+
+      <div class="product-modal-grid">
+        <!-- Product Image -->
+        <div class="product-modal-image-side">
+          <div class="product-modal-image-frame">
+            <img id="modal-product-image" src="" alt="" loading="lazy" />
+          </div>
+          <div id="modal-product-stock" class="modal-stock-badge"></div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-modal-info-side">
+          <div id="modal-product-category" class="modal-category-badge"></div>
+          <h2 id="modal-product-name" class="modal-product-title"></h2>
+          <p id="modal-product-tagline" class="modal-product-tagline"></p>
+          <div class="modal-price-row">
+            <span id="modal-product-price" class="modal-product-price"></span>
+            <span id="modal-product-volume" class="modal-product-volume"></span>
+          </div>
+
+          <!-- Tabs -->
+          <div class="modal-tabs" role="tablist" aria-label="Informasi produk">
+            <button class="modal-tab active" role="tab" aria-selected="true" 
+                    aria-controls="tab-komposisi" id="tab-btn-komposisi" data-tab="komposisi">
+              Komposisi
+            </button>
+            <button class="modal-tab" role="tab" aria-selected="false" 
+                    aria-controls="tab-cara-minum" id="tab-btn-cara-minum" data-tab="cara-minum">
+              Cara Minum
+            </button>
+            <button class="modal-tab" role="tab" aria-selected="false" 
+                    aria-controls="tab-disclaimer" id="tab-btn-disclaimer" data-tab="disclaimer">
+              Perhatian
+            </button>
+          </div>
+
+          <div class="modal-tab-content">
+            <div id="tab-komposisi" class="tab-panel active" role="tabpanel" aria-labelledby="tab-btn-komposisi">
+              <ul id="modal-composition-list" class="composition-list" role="list"></ul>
+            </div>
+            <div id="tab-cara-minum" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-cara-minum" hidden>
+              <div id="modal-instructions" class="instructions-content"></div>
+            </div>
+            <div id="tab-disclaimer" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-disclaimer" hidden>
+              <div id="modal-disclaimer" class="disclaimer-content"></div>
+            </div>
+          </div>
+
+          <!-- Add to Cart -->
+          <div class="modal-add-to-cart">
+            <div class="quantity-control" aria-label="Pilih jumlah">
+              <button class="qty-btn" id="modal-qty-minus" aria-label="Kurangi jumlah">
+                <i class="fas fa-minus" aria-hidden="true"></i>
+              </button>
+              <input type="number" id="modal-qty-input" class="qty-input" 
+                     value="1" min="1" max="99" 
+                     aria-label="Jumlah produk" readonly />
+              <button class="qty-btn" id="modal-qty-plus" aria-label="Tambah jumlah">
+                <i class="fas fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+            <button class="btn btn-primary btn-add-cart" id="modal-add-to-cart-btn">
+              <i class="fas fa-shopping-basket" aria-hidden="true"></i>
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- END PRODUCT MODAL -->
+
+  <!-- ═══════════════════════════════════════════════
+       CART SIDEBAR
+  ═══════════════════════════════════════════════ -->
+  <aside id="cart-sidebar" class="cart-sidebar" role="complementary" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="cart-sidebar-header">
+      <h2 class="cart-title">
+        <i class="fas fa-shopping-basket" aria-hidden="true"></i>
+        Keranjang Belanja
+        <span id="cart-count-sidebar" class="cart-count-label" aria-live="polite"></span>
+      </h2>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Tutup keranjang">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Cart Items -->
+    <div id="cart-items-container" class="cart-items-container" role="list" aria-label="Item di keranjang">
+      <!-- JS inject items here -->
+    </div>
+
+    <!-- Cart Empty State -->
+    <div id="cart-empty-state" class="cart-empty-state" aria-live="polite">
+      <div class="cart-empty-icon" aria-hidden="true">🛒</div>
+      <p>Keranjang masih kosong</p>
+      <small>Yuk, pilih jamu favorit Anda!</small>
+      <button class="btn btn-outline" onclick="closeCart(); setTimeout(() => document.getElementById('shop').scrollIntoView({behavior:'smooth'}), 300);">
+        Lihat Produk
+      </button>
+    </div>
+
+    <!-- Cart Footer (summary + checkout) -->
+    <div id="cart-footer" class="cart-footer" hidden>
+      <!-- Shipping Info -->
+      <div class="cart-shipping-note">
+        <i class="fas fa-truck" aria-hidden="true"></i>
+        <span>Ongkos kirim dihitung saat checkout via WA</span>
+      </div>
+
+      <!-- Price Summary -->
+      <div class="cart-summary">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal" aria-live="polite"></span>
+        </div>
+        <div class="cart-summary-row shipping-row">
+          <span>Ongkir</span>
+          <span class="cart-ongkir-info">Konfirmasi via WA</span>
+        </div>
+        <div class="cart-summary-row total-row">
+          <strong>Total Sementara</strong>
+          <strong id="cart-total" aria-live="polite"></strong>
+        </div>
+      </div>
+
+      <!-- Checkout Button -->
+      <button class="btn btn-primary btn-full" id="checkout-from-cart-btn">
+        <i class="fas fa-check-circle" aria-hidden="true"></i>
+        Lanjut ke Checkout
+      </button>
+
+      <!-- Clear Cart -->
+      <button class="btn-clear-cart" id="clear-cart-btn" aria-label="Kosongkan keranjang">
+        <i class="fas fa-trash-alt" aria-hidden="true"></i>
+        Kosongkan Keranjang
+      </button>
+    </div>
+  </aside>
+  <!-- END CART SIDEBAR -->
+
+  <!-- Cart backdrop -->
+  <div id="cart-backdrop" class="overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       CHECKOUT MODAL
+  ═══════════════════════════════════════════════ -->
+  <div id="checkout-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal-container checkout-modal-container">
+      <button class="modal-close" id="checkout-modal-close" aria-label="Tutup checkout">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+
+      <div class="checkout-modal-inner">
+        <div class="checkout-header">
+          <h2 id="checkout-title" class="checkout-title">
+            <i class="fas fa-clipboard-list" aria-hidden="true"></i>
+            Checkout
+          </h2>
+          <p class="checkout-subtitle">Isi data Anda untuk melanjutkan pemesanan via WhatsApp</p>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="checkout-order-summary">
+          <h3 class="checkout-section-title">Ringkasan Pesanan</h3>
+          <div id="checkout-items-list" class="checkout-items-list" role="list" aria-label="Daftar pesanan">
+            <!-- JS inject -->
+          </div>
+          <div class="checkout-price-summary">
+            <div class="checkout-price-row">
+              <span>Subtotal</span>
+              <span id="checkout-subtotal"></span>
+            </div>
+            <div class="checkout-price-row">
+              <span>Ongkir</span>
+              <span class="text-muted">Konfirmasi via WA</span>
+            </div>
+            <div class="checkout-price-row total">
+              <strong>Total Sementara</strong>
+              <strong id="checkout-total"></strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <form id="checkout-form" novalidate aria-label="Form checkout">
+          <h3 class="checkout-section-title">Data Penerima</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-name">Nama Lengkap <span class="required" aria-label="wajib">*</span></label>
+              <input type="text" id="co-name" name="name"
+                     placeholder="Nama penerima pesanan"
+                     autocomplete="name"
+                     maxlength="100"
+                     required aria-required="true" />
+              <span class="field-error" id="co-name-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-phone">Nomor HP / WhatsApp <span class="required" aria-label="wajib">*</span></label>
+              <input type="tel" id="co-phone" name="phone"
+                     placeholder="Contoh: 081234567890"
+                     autocomplete="tel"
+                     maxlength="15"
+                     required aria-required="true" />
+              <span class="field-error" id="co-phone-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-address">Alamat Lengkap <span class="required" aria-label="wajib">*</span></label>
+              <textarea id="co-address" name="address"
+                        placeholder="Jl. Contoh No. 123, RT/RW, Kelurahan, Kecamatan, Kota/Kab, Provinsi, Kode Pos"
+                        rows="3"
+                        maxlength="500"
+                        required aria-required="true"></textarea>
+              <span class="field-error" id="co-address-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-notes">Catatan Tambahan <span class="optional">(opsional)</span></label>
+              <textarea id="co-notes" name="notes"
+                        placeholder="Misal: tolong produk dipack extra bubble wrap"
+                        rows="2"
+                        maxlength="300"></textarea>
+            </div>
+          </div>
+
+          <!-- Shipping note -->
+          <div class="checkout-shipping-info" role="note">
+            <i class="fas fa-info-circle" aria-hidden="true"></i>
+            <div>
+              <strong>Informasi Pengiriman</strong>
+              <p>Ongkos kirim akan dikonfirmasi oleh tim kami via WhatsApp setelah pesanan masuk. 
+              Pengiriman menggunakan jasa kurir pilihan (JNE / J&T / SiCepat).</p>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="btn btn-primary btn-full btn-checkout-submit" id="checkout-submit-btn">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Pesan via WhatsApp
+          </button>
+          <p class="checkout-wa-note">
+            <i class="fas fa-lock" aria-hidden="true"></i>
+            Data Anda aman. Anda akan diarahkan ke WhatsApp untuk konfirmasi pesanan.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <!-- END CHECKOUT MODAL -->
+
+  <!-- ═══════════════════════════════════════════════
+       KONSULTASI MODAL
+  ═══════════════════════════════════════════════ -->
+  <div id="konsultasi-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="konsultasi-title" hidden>
+    <div class="modal-container konsultasi-modal-container">
+      <button class="modal-close" id="konsultasi-modal-close" aria-label="Tutup form konsultasi">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+
+      <div class="konsultasi-modal-inner">
+        <div class="konsultasi-header">
+          <div class="konsultasi-icon" aria-hidden="true">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h2 id="konsultasi-title" class="konsultasi-title">Konsultasi Jamu</h2>
+          <p class="konsultasi-subtitle">
+            Ceritakan keluhan atau pertanyaan Anda. 
+            Tim ahli kami akan merekomendasikan jamu yang tepat!
+          </p>
+        </div>
+
+        <form id="konsultasi-form" novalidate aria-label="Form konsultasi herbal">
+          <div class="form-group">
+            <label for="ks-name">Nama Anda <span class="required" aria-label="wajib">*</span></label>
+            <input type="text" id="ks-name" name="name"
+                   placeholder="Nama Anda"
+                   autocomplete="name"
+                   maxlength="100"
+                   required aria-required="true" />
+            <span class="field-error" id="ks-name-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="ks-phone">Nomor WhatsApp <span class="required" aria-label="wajib">*</span></label>
+            <input type="tel" id="ks-phone" name="phone"
+                   placeholder="081234567890"
+                   autocomplete="tel"
+                   maxlength="15"
+                   required aria-required="true" />
+            <span class="field-error" id="ks-phone-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="ks-question">Pertanyaan / Keluhan Kesehatan <span class="required" aria-label="wajib">*</span></label>
+            <textarea id="ks-question" name="question"
+                      placeholder="Contoh: Saya sering merasa lelah dan kurang stamina, jamu apa yang cocok?"
+                      rows="4"
+                      maxlength="500"
+                      required aria-required="true"></textarea>
+            <span class="field-error" id="ks-question-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Quick Options -->
+          <div class="konsultasi-quick-options" role="group" aria-label="Topik konsultasi cepat">
+            <p class="quick-options-label">Atau pilih topik cepat:</p>
+            <div class="quick-options-grid">
+              <button type="button" class="quick-option-btn" 
+                      data-question="Saya ingin tanya rekomendasi jamu untuk meningkatkan stamina dan energi.">
+                💪 Stamina
+              </button>
+              <button type="button" class="quick-option-btn" 
+                      data-question="Saya ingin tanya rekomendasi jamu untuk detoks dan membersihkan pencernaan.">
+                🌿 Detoks
+              </button>
+              <button type="button" class="quick-option-btn" 
+                      data-question="Saya ingin tanya rekomendasi jamu untuk kecantikan kulit dan berat badan.">
+                ✨ Kecantikan
+              </button>
+              <button type="button" class="quick-option-btn" 
+                      data-question="Saya ingin tanya rekomendasi jamu untuk masalah pencernaan seperti kembung atau maag.">
+                🌱 Pencernaan
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="konsultasi-submit-btn">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Konsultasi via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <!-- END KONSULTASI MODAL -->
+
+  <!-- ═══════════════════════════════════════════════
+       LEGAL MODALS (Privacy, Terms, Shipping, Refund)
+  ═══════════════════════════════════════════════ -->
+
+  <!-- Privacy Policy Modal -->
+  <div id="modal-privacy" class="modal-overlay legal-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+    <div class="modal-container legal-modal-container">
+      <button class="modal-close" onclick="hideModal('modal-privacy')" aria-label="Tutup kebijakan privasi">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <h2 id="privacy-title" class="legal-title">
+        <i class="fas fa-shield-alt" aria-hidden="true"></i> Kebijakan Privasi
+      </h2>
+      <div class="legal-content">
+        <h3>1. Informasi yang Kami Kumpulkan</h3>
+        <p>Kami mengumpulkan informasi yang Anda berikan secara langsung, seperti nama, nomor telepon, dan alamat pengiriman saat Anda melakukan pemesanan atau konsultasi.</p>
+        <h3>2. Penggunaan Informasi</h3>
+        <p>Informasi Anda digunakan hanya untuk memproses pesanan, mengirimkan produk, dan memberikan layanan konsultasi. Kami tidak menjual data Anda ke pihak ketiga.</p>
+        <h3>3. Keamanan Data</h3>
+        <p>Kami berkomitmen untuk melindungi informasi pribadi Anda dan hanya menggunakannya untuk keperluan yang disebutkan di atas.</p>
+        <h3>4. Kontak</h3>
+        <p>Jika ada pertanyaan tentang kebijakan privasi, hubungi kami di hello@jamunusantara.id.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms Modal -->
+  <div id="modal-terms" class="modal-overlay legal-modal" role="dialog" aria-modal="true" aria-labelledby="terms-title" hidden>
+    <div class="modal-container legal-modal-container">
+      <button class="modal-close" onclick="hideModal('modal-terms')" aria-label="Tutup syarat ketentuan">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <h2 id="terms-title" class="legal-title">
+        <i class="fas fa-file-contract" aria-hidden="true"></i> Syarat &amp; Ketentuan
+      </h2>
+      <div class="legal-content">
+        <h3>1. Produk Herbal</h3>
+        <p>Semua produk Jamu Nusantara adalah minuman herbal tradisional, bukan obat, dan tidak dimaksudkan untuk mengobati, mencegah, atau menyembuhkan penyakit apapun.</p>
+        <h3>2. Pemesanan</h3>
+        <p>Pemesanan dilakukan melalui WhatsApp. Pesanan dianggap sah setelah konfirmasi dari tim kami dan pembayaran diterima.</p>
+        <h3>3. Harga</h3>
+        <p>Harga yang tertera sudah termasuk harga produk. Ongkos kirim dihitung terpisah dan dikonfirmasi saat pemesanan.</p>
+        <h3>4. Peringatan Kesehatan</h3>
+        <p>Konsultasikan dengan dokter sebelum mengonsumsi produk herbal jika Anda memiliki kondisi kesehatan khusus, sedang hamil, menyusui, atau mengonsumsi obat-obatan.</p>
+        <h3>5. Belum Terdaftar BPOM / PIRT</h3>
+        <p>Produk kami belum terdaftar di BPOM maupun PIRT. Kami berkomitmen untuk proses pendaftaran ke depannya.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shipping Policy Modal -->
+  <div id="modal-shipping" class="modal-overlay legal-modal" role="dialog" aria-modal="true" aria-labelledby="shipping-title" hidden>
+    <div class="modal-container legal-modal-container">
+      <button class="modal-close" onclick="hideModal('modal-shipping')" aria-label="Tutup kebijakan pengiriman">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <h2 id="shipping-title" class="legal-title">
+        <i class="fas fa-truck" aria-hidden="true"></i> Kebijakan Pengiriman
+      </h2>
+      <div class="legal-content">
+        <h3>1. Area Pengiriman</h3>
+        <p>Kami melayani pengiriman ke seluruh wilayah Indonesia melalui jasa kurir JNE, J&T Express, dan SiCepat.</p>
+        <h3>2. Ongkos Kirim</h3>
+        <p>Ongkos kirim dihitung berdasarkan berat produk dan tujuan pengiriman. Tim kami akan mengonfirmasi ongkir setelah pesanan masuk via WhatsApp.</p>
+        <h3>3. Waktu Pemrosesan</h3>
+        <p>Pesanan diproses dalam 1–2 hari kerja setelah pembayaran dikonfirmasi. Pengiriman membutuhkan waktu 2–7 hari kerja tergantung wilayah tujuan.</p>
+        <h3>4. Produk Segar</h3>
+        <p>Karena produk kami tanpa pengawet, kami mengemas dengan hati-hati untuk menjaga kesegaran. Harap segera konsumsi atau simpan di kulkas setibanya.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Refund Policy Modal -->
+  <div id="modal-refund" class="modal-overlay legal-modal" role="dialog" aria-modal="true" aria-labelledby="refund-title" hidden>
+    <div class="modal-container legal-modal-container">
+      <button class="modal-close" onclick="hideModal('modal-refund')" aria-label="Tutup kebijakan pengembalian">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <h2 id="refund-title" class="legal-title">
+        <i class="fas fa-undo-alt" aria-hidden="true"></i> Kebijakan Pengembalian
+      </h2>
+      <div class="legal-content">
+        <h3>1. Pengembalian Produk</h3>
+        <p>Pengembalian diterima jika produk rusak saat pengiriman atau terdapat kesalahan produk dari pihak kami. Laporkan dalam 24 jam setelah produk diterima.</p>
+        <h3>2. Cara Melaporkan</h3>
+        <p>Kirimkan foto kondisi produk via WhatsApp ke nomor kami beserta nomor pesanan. Tim kami akan menindaklanjuti dalam 1x24 jam.</p>
+        <h3>3. Pengembalian Dana</h3>
+        <p>Pengembalian dana dilakukan via transfer bank dalam 3–5 hari kerja setelah klaim disetujui.</p>
+        <h3>4. Pengecualian</h3>
+        <p>Pengembalian tidak berlaku jika produk telah dibuka, dikonsumsi, atau kerusakan disebabkan oleh kelalaian pembeli.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       SUCCESS TOAST NOTIFICATION
+  ═══════════════════════════════════════════════ -->
+  <div id="toast-container" class="toast-container" role="region" aria-live="polite" aria-label="Notifikasi"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       FLOATING ACTION BUTTONS
+  ═══════════════════════════════════════════════ -->
+  <div class="floating-actions" aria-label="Aksi cepat">
+    <!-- Konsultasi Button -->
+    <button id="floating-konsultasi-btn" class="fab-btn fab-konsultasi" 
+            aria-label="Buka konsultasi jamu via WhatsApp">
+      <i class="fab fa-whatsapp" aria-hidden="true"></i>
+      <span class="fab-label">Konsultasi Jamu</span>
+    </button>
+
+    <!-- Scroll to Top -->
+    <button id="scroll-top-btn" class="fab-btn fab-scroll-top" 
+            aria-label="Kembali ke atas halaman" hidden>
+      <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+  </div>
+  <!-- END FLOATING ACTIONS -->
+
+  <!-- Modal backdrop (shared) -->
+  <div id="modal-backdrop" class="overlay-backdrop modal-backdrop" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN SCRIPT
+  ═══════════════════════════════════════════════ -->
+  <script src="script.js"></script>
+
+</body>
+</html>
