@@ -36,7 +36,7 @@
    ═══════════════════════════════════════════════════════════════ */
 const CONFIG = {
   /** Nomor WhatsApp penjual — format internasional tanpa + */
-  WA_NUMBER: '6281234567890',
+  WA_NUMBER: '6281295693039',
 
   /** Ongkir flat default (0 = dikonfirmasi via WA) */
   FLAT_SHIPPING: 0,
@@ -71,25 +71,23 @@ const CONFIG = {
 const products = [
   {
     id: 1,
-    name: 'Kunyit Asam Segar',
-    tagline: 'Detoks alami, kulit cerah, perut nyaman. Favorit sepanjang masa.',
-    price: 18000,
-    volume: '300 ml',
+    name: 'Roselime',
+    tagline: 'Kesehatan kulit, Melancarkan Pencernaan',
+    price: 10000,
+    volume: '250 ml',
     category: 'detox',
-    image: 'assets/images/kunyit-asam.jpg',
+    image: 'assets/images/Roselime.jpeg',
     emoji: '🌾',
     featured: true,
     inStock: true,
     composition: [
-      'Kunyit segar pilihan',
-      'Asam jawa asli',
-      'Gula aren alami',
-      'Air matang bersih',
-      'Garam himalaya (sejumput)',
+      'Bunga Roselia pilihan',
+      'Jeruk nipis segar',
+      'Gula berkualitas',
     ],
     instructions: `
       <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol (300 ml) setiap pagi sebelum makan, atau bisa juga sore hari sebagai minuman segar.</p>
+      <p>Minum 1 botol (250 ml) setiap pagi sebelum makan, atau bisa juga sore hari sebagai minuman segar.</p>
       <p><strong>Penyimpanan:</strong></p>
       <p>Simpan di kulkas, konsumsi dalam 3 hari setelah diterima. Kocok sebelum diminum.</p>
       <p><strong>Terbaik Dikonsumsi:</strong> Dingin atau suhu ruang.</p>
@@ -122,192 +120,6 @@ const products = [
       <p><strong>Terbaik Dikonsumsi:</strong> Dingin atau suhu ruang.</p>
     `,
     disclaimer: `Produk herbal tradisional, bukan obat. Hati-hati untuk penderita diabetes karena mengandung gula aren. Konsultasikan dengan dokter untuk penggunaan pada anak di bawah 6 tahun. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 3,
-    name: 'Temulawak Madu',
-    tagline: 'Nafsu makan meningkat, hati sehat, cocok untuk anak & dewasa.',
-    price: 20000,
-    volume: '300 ml',
-    category: 'digestive',
-    image: 'assets/images/temulawak.jpg',
-    emoji: '🍯',
-    featured: true,
-    inStock: true,
-    composition: [
-      'Temulawak segar grade A',
-      'Madu murni asli',
-      'Kayu manis bubuk',
-      'Lada hitam (sejumput)',
-      'Air matang bersih',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol sehari, 30 menit sebelum makan untuk hasil optimal. Bisa juga diminum saat perut terasa tidak nyaman.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas, konsumsi dalam 3 hari. Endapan wajar, kocok sebelum diminum.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. Mengandung madu, tidak disarankan untuk bayi di bawah 1 tahun. Konsultasikan dengan dokter jika sedang mengonsumsi obat pengencer darah. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 4,
-    name: 'Jahe Merah Sereh',
-    tagline: 'Hangat dari dalam, imunitas kuat, cocok saat cuaca dingin.',
-    price: 17000,
-    volume: '250 ml',
-    category: 'stamina',
-    image: 'assets/images/jahe-merah.jpg',
-    emoji: '🔥',
-    featured: true,
-    inStock: true,
-    composition: [
-      'Jahe merah segar',
-      'Sereh batang segar',
-      'Gula aren asli',
-      'Kayu manis batang',
-      'Cengkeh (sejumput)',
-      'Air matang bersih',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol saat badan terasa masuk angin atau cuaca dingin. Bisa diminum hangat dengan cara rendam botol di air hangat 5 menit.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas atau suhu ruang, konsumsi dalam 2 hari. Kocok sebelum diminum.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. Rasa pedas/hangat normal dari jahe merah. Tidak disarankan untuk penderita GERD akut. Konsultasikan dengan dokter jika sedang hamil. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 5,
-    name: 'Sirih Kunci Cantik',
-    tagline: 'Keputihan teratasi, badan segar, kulit glowing alami.',
-    price: 22000,
-    volume: '300 ml',
-    category: 'beauty',
-    image: 'assets/images/sirih-kunci.jpg',
-    emoji: '✨',
-    featured: true,
-    inStock: true,
-    composition: [
-      'Daun sirih segar pilihan',
-      'Kunci pepet (Kaempferia rotunda)',
-      'Kunyit putih',
-      'Asam jawa sedikit',
-      'Gula aren',
-      'Air matang bersih',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol setiap pagi hari, sebelum makan. Konsumsi rutin 1–2 minggu untuk hasil optimal.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas, konsumsi dalam 3 hari. Kocok sebelum diminum.</p>
-      <p><strong>Catatan:</strong> Warna hijau alami dari daun sirih adalah normal.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. Khusus wanita dewasa. Tidak untuk ibu hamil. Jika gejala berlanjut, konsultasikan ke dokter. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 6,
-    name: 'Lidah Buaya Aloe Fresh',
-    tagline: 'Pencernaan lancar, kulit lembap, efek pendingin alami.',
-    price: 19000,
-    volume: '350 ml',
-    category: 'digestive',
-    image: 'assets/images/lidah-buaya.jpg',
-    emoji: '💚',
-    featured: true,
-    inStock: true,
-    composition: [
-      'Gel lidah buaya segar',
-      'Air kelapa muda',
-      'Jeruk nipis segar',
-      'Gula aren cair',
-      'Garam himalaya',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol setiap sore atau malam hari. Cocok juga dikonsumsi setelah makan pedas.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Harus disimpan di kulkas, konsumsi dalam 2 hari. Tekstur gel normal, kocok sebelum diminum.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. Efek pencahar ringan normal. Tidak disarankan dikonsumsi berlebihan (max 1 botol/hari). Tidak untuk anak di bawah 5 tahun. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 7,
-    name: 'Wedang Uwuh Premium',
-    tagline: 'Rempah lengkap, tubuh hangat, aroma yang menenangkan jiwa.',
-    price: 25000,
-    volume: '400 ml',
-    category: 'stamina',
-    image: 'assets/images/wedang-uwuh.jpg',
-    emoji: '☕',
-    featured: false,
-    inStock: true,
-    composition: [
-      'Jahe merah segar',
-      'Kayu manis batang',
-      'Cengkeh pilihan',
-      'Pala bubuk (sedikit)',
-      'Kayu secang (pewarna alami)',
-      'Gula batu asli',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Sajikan hangat sebagai wedang. Bisa direbus ulang jika ingin lebih panas. Minum 1 botol per hari, cocok di pagi atau malam hari.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas, konsumsi dalam 3 hari. Warna merah alami dari kayu secang.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. Minuman rempah dengan rasa hangat kuat. Tidak disarankan diminum dingin. Tidak untuk penderita hipertensi berat. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 8,
-    name: 'Kunyit Putih Pelangsing',
-    tagline: 'Bantu jaga berat badan ideal, metabolisme meningkat.',
-    price: 23000,
-    volume: '300 ml',
-    category: 'beauty',
-    image: 'assets/images/kunyit-putih.jpg',
-    emoji: '🌸',
-    featured: false,
-    inStock: true,
-    composition: [
-      'Kunyit putih (Kaempferia rotunda)',
-      'Temulawak',
-      'Jeruk nipis segar',
-      'Madu murni',
-      'Air matang bersih',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 1 botol setiap pagi sebelum sarapan. Konsumsi rutin minimal 2 minggu untuk hasil optimal. Imbangi dengan pola makan sehat.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas, konsumsi dalam 3 hari. Kocok sebelum diminum.</p>
-    `,
-    disclaimer: `Produk herbal pendukung diet, bukan obat pelangsing. Tidak menggantikan pola makan sehat dan olahraga. Tidak untuk ibu hamil dan menyusui. Belum terdaftar BPOM/PIRT.`,
-  },
-  {
-    id: 9,
-    name: 'Daun Pepaya Pahit',
-    tagline: 'Detoks mendalam, demam berdarah pencegahan, anti radang.',
-    price: 16000,
-    volume: '200 ml',
-    category: 'detox',
-    image: 'assets/images/daun-pepaya.jpg',
-    emoji: '🍃',
-    featured: false,
-    inStock: false,
-    composition: [
-      'Daun pepaya muda segar',
-      'Madu murni (pemanis alami)',
-      'Jahe sedikit (penetral rasa pahit)',
-      'Air matang bersih',
-    ],
-    instructions: `
-      <p><strong>Cara Konsumsi:</strong></p>
-      <p>Minum 100 ml (setengah botol) dua kali sehari. Rasa pahit adalah normal dan merupakan zat aktif utamanya.</p>
-      <p><strong>Tips:</strong> Tutup hidung saat minum jika tidak tahan rasa pahit.</p>
-      <p><strong>Penyimpanan:</strong></p>
-      <p>Simpan di kulkas, konsumsi dalam 2 hari.</p>
-    `,
-    disclaimer: `Produk herbal tradisional, bukan obat. SANGAT PAHIT — tidak disarankan untuk anak-anak. Tidak untuk ibu hamil. Tidak digunakan sebagai pengganti pengobatan medis DBD. Segera ke dokter jika gejala DBD berlanjut. Belum terdaftar BPOM/PIRT.`,
   },
 ];
 
